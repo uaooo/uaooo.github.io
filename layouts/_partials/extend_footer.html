@@ -27,6 +27,12 @@
 </script>
 {{- end }}
 
+{{- /* 花瓣 canvas：所有首页分页（第 1 页、page/2、page/3…）都输出。
+       文章页和其他页面没有，保持阅读干净。 */ -}}
+{{- if .IsHome }}
+<canvas class="page-petals" id="page-petals" aria-hidden="true"></canvas>
+{{- end }}
+
 <script>
 
     /* 粉色花瓣：
