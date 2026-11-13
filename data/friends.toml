@@ -33,8 +33,3 @@ url = "https://www.cnblogs.com/msjs"
 desc = "超级厉害的 re 手 是我的偶像"
 avatar = "/images/friends/msjs.webp"
 
-[[friends]]
-name = "Lamb"
-url = "https://lamb-fish.github.io/"
-desc = "crypto 大手子"
-avatar = "/images/friends/lamb.webp"
