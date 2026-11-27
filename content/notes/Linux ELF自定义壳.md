@@ -54,7 +54,7 @@ showtoc = true
 
 不用记复杂格式，只需要记住4个关键部分，工具所有逻辑都围绕它们展开：
 
-![](/images/Linux ELF自定义壳/image.webp)
+![](/images/Linux-ELF自定义壳/image.webp)
 
 **核心知识点**：
 
@@ -70,7 +70,7 @@ showtoc = true
 
 左边是载荷的注入和处理；右边是执行流程劫持与最终生成。
 
-![](/images/Linux ELF自定义壳/QQ_1791082729835.webp)
+![](/images/Linux-ELF自定义壳/QQ_1791082729835.webp)
 
 设计核心原则：
 
